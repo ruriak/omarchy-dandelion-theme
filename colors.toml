@@ -1,0 +1,33 @@
+# Dandelion: deep botanical teal and crisp dandelion frost
+# Photography by ruriak — https://www.flickr.com/photos/ruriak/
+mode = "dark"
+
+accent = "#6ec5b8"
+selection = "#1d4d44"
+muted = "#5e857e"
+
+background = "#0d2621"
+dark_background = "#091e1a"
+darker_background = "#061613"
+lighter_background = "#153831"
+
+foreground = "#dcebf2"
+dark_foreground = "#82a8a4"
+light_foreground = "#bcd6e0"
+bright_foreground = "#f0f7fb"
+
+red = "#e07a82"
+yellow = "#d9cf89"
+orange = "#dca07a"
+green = "#6ec49c"
+cyan = "#6ec5b8"
+blue = "#7eb8d6"
+magenta = "#b89ad4"
+brown = "#8a9978"
+
+bright_red = "#ef989f"
+bright_yellow = "#eae2a8"
+bright_green = "#8fdab7"
+bright_cyan = "#8edbd0"
+bright_blue = "#9fd0ea"
+bright_magenta = "#cfb7e6"
